@@ -1,0 +1,31 @@
+# 构建输出目录与编译产物
+build/
+build-*/
+PID_Control/build/
+PID_Control/build-*/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Qt Creator / IDE 个人配置
+.qtcreator/
+PID_Control/.qtcreator/
+*.user
+*.user.*
+CMakeLists.txt.user*
+.vscode/
+.vs/
+
+# 第三方源码压缩归档与根目录重复解压副本（工程源码已内嵌至 PID_Control/）
+*.tar.gz
+*.zip
+/QCustomPlot/
+/QXlsx-master/
+
+# 本地采集数据与原始协议文档
+*.xlsx
+/功能通信地址对照表.pdf

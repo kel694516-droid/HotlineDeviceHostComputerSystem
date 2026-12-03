@@ -1,0 +1,18 @@
+# 构建输出目录与编译产物
+build/
+build-*/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Qt Creator / IDE 个人配置
+.qtcreator/
+*.user
+*.user.*
+CMakeLists.txt.user*
+.vscode/
+.vs/
